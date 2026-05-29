@@ -1,0 +1,10 @@
+C:\Users\7510\source\repos\MzanziPayrollSystem\MzanziPayrollSystem\bin\Debug\MzanziPayrollSystem.exe.config
+C:\Users\7510\source\repos\MzanziPayrollSystem\MzanziPayrollSystem\bin\Debug\MzanziPayrollSystem.exe
+C:\Users\7510\source\repos\MzanziPayrollSystem\MzanziPayrollSystem\bin\Debug\MzanziPayrollSystem.pdb
+C:\Users\7510\source\repos\MzanziPayrollSystem\MzanziPayrollSystem\obj\Debug\MzansiPayrollSystem.csproj.AssemblyReference.cache
+C:\Users\7510\source\repos\MzanziPayrollSystem\MzanziPayrollSystem\obj\Debug\MzanziPayrollSystem.Properties.Resources.resources
+C:\Users\7510\source\repos\MzanziPayrollSystem\MzanziPayrollSystem\obj\Debug\MzansiPayrollSystem.csproj.GenerateResource.cache
+C:\Users\7510\source\repos\MzanziPayrollSystem\MzanziPayrollSystem\obj\Debug\MzansiPayrollSystem.csproj.CoreCompileInputs.cache
+C:\Users\7510\source\repos\MzanziPayrollSystem\MzanziPayrollSystem\obj\Debug\MzanziPayrollSystem.exe
+C:\Users\7510\source\repos\MzanziPayrollSystem\MzanziPayrollSystem\obj\Debug\MzanziPayrollSystem.pdb
+C:\Users\7510\source\repos\MzanziPayrollSystem\MzanziPayrollSystem\obj\Debug\MzanziPayrollSystem.Form1.resources
